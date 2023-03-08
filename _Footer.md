@@ -1,0 +1,1 @@
+本wiki为DTTD的设定wiki
